@@ -62,6 +62,9 @@ gemini extensions install https://github.com/mvanhorn/last30days-skill.git
 ```
 
 ### Manual Install (Claude Code / Codex)
+
+Before cloning, use Git 2.56.1 or later, a patched maintenance release, or a Git package with your OS vendor's [security backport](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/). Clone only from repositories you trust.
+
 ```bash
 git clone https://github.com/mvanhorn/last30days-skill.git ~/.claude/skills/last30days
 ```
